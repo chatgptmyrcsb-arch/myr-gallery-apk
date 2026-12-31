@@ -1,9 +1,10 @@
 {
-  "versionName": "0.7.3",
-  "versionCode": 10,
-  "size": 5104203,
-  "sha256": "d11896db75bd101324b80714f38f033195ab47aa543539b74aa00c4a65d9f7a2",
+  "versionName": "0.8.0",
+  "versionCode": 11,
+  "size": 4835584,
+  "sha256": "c40f25029f9b79b69c35f150b45485430796652eb40c59ed74f3acf3f8c3b4f9",
   "notes": [
-    "Gambar dari Drive turun ke phone dengan lebih laju dan tak tersangkut."
+    "Tak perlu Sign in atau Approve. Buka app, gambar dari Drive turun sendiri.",
+    "Link customer yang boleh dibuka walaupun browser ada banyak akaun Google."
   ]
 }
