@@ -1,10 +1,13 @@
 {
-  "versionName": "0.8.0",
-  "versionCode": 11,
-  "size": 4835584,
-  "sha256": "c40f25029f9b79b69c35f150b45485430796652eb40c59ed74f3acf3f8c3b4f9",
+  "versionName": "0.9.0",
+  "versionCode": 12,
+  "size": 3955166,
+  "sha256": "b9d35a86f6f3567ab62416f0b18ad4883cf642143ba236a2340bc9a70b3ba3a0",
   "notes": [
-    "Tak perlu Sign in atau Approve. Buka app, gambar dari Drive turun sendiri.",
-    "Link customer yang boleh dibuka walaupun browser ada banyak akaun Google."
+    "Kamera terus terbuka. Tekan Project, isi nama customer, lokasi dan tarikh masuk sendiri.",
+    "Tekan lama gambar untuk pilih: Project, Move, Link, Share, Delete keluar di atas.",
+    "Gambar phone naik ke Drive hanya bila kau tekan Sync.",
+    "Link untuk gambar atau folder pilihan sahaja. Bila customer tanda gambar, phone kau dapat mesej.",
+    "Helaian ukuran PDF, kabinet 3D ikut saiz, moodboard dan prompt gambar AI."
   ]
 }
