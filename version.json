@@ -1,9 +1,9 @@
 {
-  "versionName": "0.7.2",
-  "versionCode": 9,
-  "size": 5110259,
-  "sha256": "7f8cd32c622e7b57a0b6f760eacd684a5edf3db646564e5d037c12879ef410b7",
+  "versionName": "0.7.3",
+  "versionCode": 10,
+  "size": 5104203,
+  "sha256": "d11896db75bd101324b80714f38f033195ab47aa543539b74aa00c4a65d9f7a2",
   "notes": [
-    "Approve terus buka app, tak terbatal bila Sign in ditekan lagi."
+    "Gambar dari Drive turun ke phone dengan lebih laju dan tak tersangkut."
   ]
 }
