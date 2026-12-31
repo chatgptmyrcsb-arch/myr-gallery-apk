@@ -1,10 +1,10 @@
 {
-  "versionName": "0.6.0",
-  "versionCode": 6,
-  "size": 5172611,
-  "sha256": "0ca74557c0117028714d51a02637cc9a2da2fb48270ca076d8a7cb91ec417e29",
+  "versionName": "0.7.0",
+  "versionCode": 7,
+  "size": 5108263,
+  "sha256": "ef4fc5b5010e8fc0176b0dd317b16c90aca6f26279682d40bc388e8fb614dfbd",
   "notes": [
-    "Satu cara masuk: isi nama dan email, tekan Sign in",
-    "Pemilik approve staff terus dari email"
+    "Masuk tanpa kod. Isi nama dan email, tunggu pemilik tekan Approve, app terbuka sendiri.",
+    "Setiap phone baru perlu satu Approve."
   ]
 }
