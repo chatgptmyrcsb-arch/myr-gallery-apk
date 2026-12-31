@@ -1,10 +1,9 @@
 {
-  "versionName": "0.7.0",
-  "versionCode": 7,
-  "size": 5108263,
-  "sha256": "ef4fc5b5010e8fc0176b0dd317b16c90aca6f26279682d40bc388e8fb614dfbd",
+  "versionName": "0.7.1",
+  "versionCode": 8,
+  "size": 5109155,
+  "sha256": "a209b405b2abe76cae70e789373efd1550c974dd1e94c3e3619777a2d36fcb17",
   "notes": [
-    "Masuk tanpa kod. Isi nama dan email, tunggu pemilik tekan Approve, app terbuka sendiri.",
-    "Setiap phone baru perlu satu Approve."
+    "Baiki app tersangkut di Signing in."
   ]
 }
