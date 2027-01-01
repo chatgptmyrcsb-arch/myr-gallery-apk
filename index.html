@@ -17,6 +17,7 @@ nav button{flex:none;height:44px;padding:0 18px;border-radius:22px;border:1px so
 #f button::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(#0000,#000b)}#f b,#f span{position:absolute;left:18px;right:18px;z-index:1}#f b{bottom:36px;font-size:24px;font-weight:800;line-height:1.2}#f span{bottom:14px;font-size:14px;font-weight:600}
 #g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:14px;padding-bottom:32px}#g button{aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:var(--sk)}#g img{width:100%;height:100%;object-fit:cover}
 img{animation:m .2s ease-out}@keyframes m{from{opacity:0}}
+.bp{position:relative;border-radius:16px;overflow:hidden;background:var(--sk);display:grid;max-width:900px;margin:0 auto 32px;touch-action:pan-y}.bp img{grid-area:1/1;width:100%;height:min(70vh,120vw);object-fit:contain;animation:none;background:#111113}.bp i{position:absolute;inset:0 auto 0 50%;width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px #0006;pointer-events:none}.bp i::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px;border-radius:50%;background:#fff;box-shadow:0 1px 6px #0006}.bp b{position:absolute;top:12px;padding:6px 14px;border-radius:10px;background:#000b;color:#fff;font-weight:600;pointer-events:none}.bp b+b{right:12px}.bp b:first-of-type{left:12px}.bp input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}.bp:focus-within{outline:3px solid #2f6fb3;outline-offset:2px}
 .k{padding:64px 16px;text-align:center;color:var(--mut)}.k b{display:block;color:var(--ink);font-size:19px;margin-bottom:4px}.k button{height:48px;padding:0 20px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:600;margin-top:16px}
 #b{position:fixed;inset:0;z-index:5;background:#000;color:#fff;display:flex;flex-direction:column}#b[hidden]{display:none}#b div.t{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 18px}#b .t b{flex:1;font-weight:600}#b .ib{margin:0}
 #l{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#l>div{flex:0 0 100%;height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:grid;place-items:center}#l img{width:100%;height:100%;object-fit:contain;grid-area:1/1}
@@ -100,8 +101,16 @@ function kirim() {
   const id = [...tanda]
   pelayan('awamSuka', KOD, id).then(() => { if (hantar === 'jalan') hantar = 'dah'; segar() }, (e) => { hantar = ''; segar(); r.children[2].textContent = e && e.ralat === 'TIADA_LINK' ? 'This link has ended. Ask MYR Furniture for a new one.' : e && e.ralat === 'TERLALU_KERAP' ? 'Too many tries. Wait 10 minutes, then send again.' : 'Your picks were not sent. Check your internet, then send again.' })
 }
+/* Before After: leret garis untuk banding dua gambar. */
+function banding(l) {
+  const a = E('img', { alt: 'Before', draggable: false }), b = E('img', { alt: 'After', draggable: false }), g = E('i'), r = E('input', { type: 'range', min: 0, max: 100, value: 50 }), ke = () => { b.style.clipPath = 'inset(0 0 0 ' + r.value + '%)'; g.style.left = r.value + '%' }
+  r.setAttribute('aria-label', 'Slide to compare before and after'); r.oninput = ke; ke();
+  [a, b].forEach((e, n) => { minta(l[n], false, (s) => { if (!e.src) e.src = s }); minta(l[n], true, (s) => { e.src = s }) })
+  return E('div', { className: 'bp' }, a, b, g, E('b', { textContent: 'Before' }), E('b', { textContent: 'After' }), r)
+}
 function lukisLink(w) {
   const l = P.g
+  if (P.lepas) return w.replaceChildren(E('header', {}, E('img', { src: LOGO, alt: 'MYR Furniture' }), E('h1', { textContent: P.tajuk })), E('p', { className: 'h', textContent: 'Slide the line to compare before and after.' }), banding(l))
   w.replaceChildren(E('header', {}, E('img', { src: LOGO, alt: 'MYR Furniture' }), E('h1', { textContent: P.tajuk })),
     ...(P.suka && l.length ? [E('p', { className: 'h', textContent: P.satu ? 'Open each design, then choose the one you like.' : 'Tap the heart on the photos you like, then send your picks.' })] : []),
     l.length ? E('div', { id: 'g', className: P.suka ? 'p' : '' }, ...l.map((id, n) => { const b = letak(E('button', { onclick: () => buka(n) }), id), t = P.info && P.info[id]; b.setAttribute('aria-label', 'Open photo ' + (n + 1)); return E('figure', {}, b, P.suka ? pilihan(id, n) : null, t ? E('figcaption', { textContent: t }) : null) }))

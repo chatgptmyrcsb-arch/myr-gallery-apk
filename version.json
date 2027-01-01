@@ -1,13 +1,14 @@
 {
-  "versionName": "0.9.0",
-  "versionCode": 12,
-  "size": 3955166,
-  "sha256": "b9d35a86f6f3567ab62416f0b18ad4883cf642143ba236a2340bc9a70b3ba3a0",
+  "versionName": "0.10.0",
+  "versionCode": 13,
+  "size": 4366618,
+  "sha256": "74f33b82af2d0847e0c09c93e10fe650b73cc34312354c3d5c9dc97e3d3858b9",
   "notes": [
-    "Kamera terus terbuka. Tekan Project, isi nama customer, lokasi dan tarikh masuk sendiri.",
-    "Tekan lama gambar untuk pilih: Project, Move, Link, Share, Delete keluar di atas.",
-    "Gambar phone naik ke Drive hanya bila kau tekan Sync.",
-    "Link untuk gambar atau folder pilihan sahaja. Bila customer tanda gambar, phone kau dapat mesej.",
-    "Helaian ukuran PDF, kabinet 3D ikut saiz, moodboard dan prompt gambar AI."
+    "Gambar kamera terus masuk Projects. Belum tahu nama? Ia duduk dalam No name, isi nama bila-bila masa.",
+    "Ukur tapak dalam satu page. Semua optional, boleh tambah ukuran sendiri, dan terus jadi kabinet 3D.",
+    "Before After daripada dua gambar, hantar ke WhatsApp sebagai satu gambar.",
+    "Find a design: cari ikut jenis, bentuk, warna, material dan lebar.",
+    "Satu butang Send untuk WhatsApp, link customer, PDF ukuran dan app lain.",
+    "Bahasa Melayu, English atau Campur. Tukar dalam tab Drive."
   ]
 }
