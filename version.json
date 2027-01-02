@@ -1,13 +1,11 @@
 {
-  "versionName": "0.11.0",
-  "versionCode": 14,
-  "size": 4234631,
-  "sha256": "8f01b14227439fa470da30da82a572fa5354693ceea77f68b850e92389c8a735",
+  "versionName": "0.12.0",
+  "versionCode": 15,
+  "size": 4275977,
+  "sha256": "cd00b8b4b59e574bb1609e63e7ec674508d169a15edbd7626af2b19a419d7b62",
   "notes": [
-    "Isi nama sekali sahaja. Gambar yang kau ambil masuk folder nama kau dalam Drive dengan sendiri.",
-    "Gambar project hanya keluar pada device kau. Gambar produk kekal untuk semua.",
-    "Cari project ikut tahun, bulan atau pilih hari pada kalendar.",
-    "Guna tablet juga? Taip email yang sama, tekan Allow pada phone pertama.",
-    "Buka gambar project: nama client, lokasi dan tarikh terus nampak. Nama gambar dah dibuang."
+    "Gambar project boleh didelete. Hilang di phone, PC dan Drive, dan boleh Undo.",
+    "Gambar yang didelete duduk dalam Bin 30 hari, boleh Restore. Gambar produk kekal dalam Drive.",
+    "Save lakaran: pilih Save as copy atau Save over this photo. App tanya dulu sebelum ganti gambar."
   ]
 }
