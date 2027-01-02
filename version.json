@@ -1,14 +1,13 @@
 {
-  "versionName": "0.10.0",
-  "versionCode": 13,
-  "size": 4366618,
-  "sha256": "74f33b82af2d0847e0c09c93e10fe650b73cc34312354c3d5c9dc97e3d3858b9",
+  "versionName": "0.11.0",
+  "versionCode": 14,
+  "size": 4234631,
+  "sha256": "8f01b14227439fa470da30da82a572fa5354693ceea77f68b850e92389c8a735",
   "notes": [
-    "Gambar kamera terus masuk Projects. Belum tahu nama? Ia duduk dalam No name, isi nama bila-bila masa.",
-    "Ukur tapak dalam satu page. Semua optional, boleh tambah ukuran sendiri, dan terus jadi kabinet 3D.",
-    "Before After daripada dua gambar, hantar ke WhatsApp sebagai satu gambar.",
-    "Find a design: cari ikut jenis, bentuk, warna, material dan lebar.",
-    "Satu butang Send untuk WhatsApp, link customer, PDF ukuran dan app lain.",
-    "Bahasa Melayu, English atau Campur. Tukar dalam tab Drive."
+    "Isi nama sekali sahaja. Gambar yang kau ambil masuk folder nama kau dalam Drive dengan sendiri.",
+    "Gambar project hanya keluar pada device kau. Gambar produk kekal untuk semua.",
+    "Cari project ikut tahun, bulan atau pilih hari pada kalendar.",
+    "Guna tablet juga? Taip email yang sama, tekan Allow pada phone pertama.",
+    "Buka gambar project: nama client, lokasi dan tarikh terus nampak. Nama gambar dah dibuang."
   ]
 }
