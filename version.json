@@ -1,11 +1,11 @@
 {
-  "versionName": "0.13.0",
-  "versionCode": 16,
-  "size": 3756308,
-  "sha256": "d22e8d964341cbd8256e938e5831a79915373354def9a0a699568ba06bd1a3c8",
+  "versionName": "0.13.1",
+  "versionCode": 17,
+  "size": 3854563,
+  "sha256": "e829da55fd3261d70849e701318ea9706f24e44f8b6a370635f5d32d7a273656",
   "notes": [
-    "Tarik skrin ke bawah untuk refresh. App semak Drive dan masukkan gambar terbaru.",
-    "Kalau tiada internet atau WiFi, app beritahu sebabnya.",
-    "Soalan Allow kini menyebut iPad atau iPhone."
+    "App terus buka ke Albums. Nama tak ditanya lagi masa app dibuka.",
+    "Nama ditanya sekali, bila nak ambil gambar, sync atau buka Projects.",
+    "Tarik skrin ke bawah untuk refresh."
   ]
 }
