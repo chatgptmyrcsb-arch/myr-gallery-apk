@@ -1,11 +1,11 @@
 {
-  "versionName": "0.12.0",
-  "versionCode": 15,
-  "size": 4275977,
-  "sha256": "cd00b8b4b59e574bb1609e63e7ec674508d169a15edbd7626af2b19a419d7b62",
+  "versionName": "0.13.0",
+  "versionCode": 16,
+  "size": 3756308,
+  "sha256": "d22e8d964341cbd8256e938e5831a79915373354def9a0a699568ba06bd1a3c8",
   "notes": [
-    "Gambar project boleh didelete. Hilang di phone, PC dan Drive, dan boleh Undo.",
-    "Gambar yang didelete duduk dalam Bin 30 hari, boleh Restore. Gambar produk kekal dalam Drive.",
-    "Save lakaran: pilih Save as copy atau Save over this photo. App tanya dulu sebelum ganti gambar."
+    "Tarik skrin ke bawah untuk refresh. App semak Drive dan masukkan gambar terbaru.",
+    "Kalau tiada internet atau WiFi, app beritahu sebabnya.",
+    "Soalan Allow kini menyebut iPad atau iPhone."
   ]
 }
